@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <title>STORIA - tris</title>
+    
+
+    <style>
+        h1, h2 {
+    font-weight: bold;
+    font-family: Arial, sans-serif;
+    color:#003366;
+}
+
+body {
+            font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+            line-height: 1.8;
+            color: #333;
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 40px 20px;
+            background-color: #fdfdfd;
+            .highlight-box {
+            background-color: #ecf0f1;
+            padding: 25px;
+            border-radius: 8px;
+            margin: 30px 0;
+            font-style: italic;
+        }
+table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 30px 0;
+            background: white;
+        }
+th, td {
+            border: 1px solid #ddd;
+            padding: 15px;
+            text-align: left;
+        }
+th {
+            background-color: #2c3e50;
+            color: white;
+        }
+tr:nth-child(even) {
+            background-color: #f9f9f9;
+        }
+
+
+#titolo {
+    height: 60px;
+    font-weight: bold;
+    font-size: 200%;
+    color:#ffffff;
+    background-color: #09df97;
+    padding-left: 20px;
+    display: flex;
+    align-items: center;
+}
+
+#titolo2 {
+    height: 60px;
+    font-weight: bold;
+    font-size: 150%;
+    padding-left: 20px;
+    display: flex;
+    align-items: center;
+    background-color: #e6e6e6;
+    color:#09df97;
+}
+
+
+#navbar {
+    border: 2px solid #ffffff;
+    background-color:#09df97;
+}
+
+#navbar ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 10px;
+    display: flex;
+    gap: 20px;
+}
+
+#navbar li {
+    font-weight: bold;
+}
+
+#navbar a:link {
+    color: #ffffff;
+    text-decoration: none;
+}
+#navbar a:visited {
+    color:#003366;
+    text-decoration: none;
+}
+
+#navbar a:hover {
+    color:#ff6600;
+}
+
+#navbar .attivo {
+    color: #ff6600 !important; 
+    text-decoration: underline;
+    font-weight: bold;
+}
+
+
+#contenuto {
+    background-color:#ffffff;
+    margin: 20px auto;
+    width: 60%;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.notizia {
+    font-size: 90%;
+}
+
+
+.box-film {
+    border: 2px solid #003366;
+    padding: 15px;
+    margin: 20px 0;
+    border-radius: 10px;
+    background-color: #d9ecff;
+}
+
+.box-film img {
+    width: 120px;
+    float: left;
+    margin-right: 20px;
+    border-radius: 10px;
+}
+
+.box-film:hover {
+    background-color: #cce4ff;
+}
+
+
+#footer {
+    margin-top: 40px;
+    padding: 20px;
+    text-align: center;
+    font-weight: bold;
+    background-color: #09df97;
+    color:#ffffff;
+}
+
+#footer a:link,
+#footer a:visited {
+    color:#318d06;
+    text-decoration: none;
+}
+
+#footer a:hover {
+    color:#ffcc00;
+}
+        
+    </style>
+</head>
+
+<body>
+
+    <div id="titolo">
+        Ludopatia e Gioco d'Azzardo
+    </div>
+
+    <div id="titolo2">
+        progetto di informatica e ed.civica
+    </div>
+
+    <div id="navbar">
+        <ul>
+            <li><a href="index.html"> Home </a></li>
+            <li><a href="quiz.html"> Quiz Gaming e Ludopatia</a></li>
+            <li><a class="attivo" href="storia.html"> Storia del Gioco Tris </a></li>
+            <li><a href="tris.html"> Gioco del Tris (2P) </a></li>
+        </ul>
+    </div>
+
+    <img src="gioco-dei-tris-sulla-sabbia.webp">
+
+    <div id="storia">
+
+    <p class="capoverso-iniziale">Il gioco del tris, conosciuto internamente al mondo anglosassone come <em>Tic-Tac-Toe</em> e in ambito accademico come uno dei primi esempi di gioco a informazione perfetta, vanta una storia che affonda le radici in un passato millenario. Sebbene il dibattito moderno si concentri spesso sull'evoluzione digitale e sulle implicazioni psicologiche del gaming, la storia del tris rappresenta il precursore perfetto per comprendere come l'essere umano sia passato dai semplici solchi nella pietra ai complessi algoritmi odierni.</p>
+    </section>
+
+    <section>
+        <h2>1. Le Radici Antiche: L'Egitto e il Terni Lapilli</h2>
+        <p>Le prime tracce di giochi basati sull'allineamento di tre simboli risalgono all'Antico Egitto. Archeologi hanno rinvenuto schemi di gioco incisi sulle tegole dei tetti di templi risalenti a circa il 1300 a.C. Tuttavia, la versione più documentata e strutturata dell'antichità è indubbiamente il <strong>Terni Lapilli</strong>, popolarissimo nell'Antica Roma.</p>
+        
+        <p>A differenza del tris moderno, dove si scrive su carta, il <em>Terni Lapilli</em> si giocava con dei sassolini (lapilli). Ogni giocatore ne aveva tre e, una volta posizionati sulla griglia 3x3, doveva muoverli strategicamente finché uno dei due non riusciva a metterne tre in fila. Le strade di Roma, i gradini dei templi e i fori sono ancora oggi pieni di queste griglie incise dai cittadini romani, testimoniando un passatempo che univa tutte le classi sociali.</p>
+        
+        <div class="highlight-box">
+            "Il Terni Lapilli non era solo un gioco, ma una palestra mentale per il cittadino romano, un esercizio di logica elementare che preparava alle complessità della strategia politica e militare."
+        </div>
+    </section>
+
+    <section>
+        <h2>2. Il Medioevo e l'Evoluzione del Nome</h2>
+        <p>Durante il Medioevo, varianti del tris si diffusero in tutto il mondo. In Inghilterra era noto come "Noughts and Crosses" (Zeri e Croci). Il termine moderno "Tic-Tac-Toe" apparve solo più tardi, probabilmente derivando da un gioco di conteggio popolare nel XIX secolo o dal suono onomatopeico del gessetto che colpisce rapidamente la lavagna durante le partite veloci.</p>
+        
+        <table>
+            <thead>
+                <tr>
+                    <th>Epoca</th>
+                    <th>Nome del Gioco</th>
+                    <th>Caratteristiche principali</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>1300 a.C.</td>
+                    <td>Incisioni Egizie</td>
+                    <td>Griglie semplici su pietra.</td>
+                </tr>
+                <tr>
+                    <td>I sec. a.C.</td>
+                    <td>Terni Lapilli (Roma)</td>
+                    <td>Uso di pedine mobili su griglia 3x3.</td>
+                </tr>
+                <tr>
+                    <td>XVIII sec.</td>
+                    <td>Noughts and Crosses</td>
+                    <td>Diffusione su carta e lavagna in Europa.</td>
+                </tr>
+                <tr>
+                    <td>1952</td>
+                    <td>OXO</td>
+                    <td>Prima versione digitale su computer EDSAC.</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <section>
+        <h2>3. Il Tris nell'Era Informatica: OXO (1952)</h2>
+        <p>Il tris occupa un posto d'onore nella storia della tecnologia. Nel 1952, Sandy Douglas creò <strong>OXO</strong> per il computer EDSAC presso l'Università di Cambridge. Si trattava di uno dei primissimi videogiochi della storia. Mentre oggi l'industria globale genera ricavi per circa 184 miliardi di dollari, OXO nacque come esperimento accademico puro.</p>
+        
+        <p>Il computer visualizzava la griglia su un tubo catodico e l'utente inseriva le mosse tramite un selettore telefonico a disco. Questo esperimento dimostrò per la prima volta che una macchina poteva competere con l'intelletto umano in un sistema di regole chiuso, aprendo la strada a tutta la teoria dei giochi moderna e all'intelligenza artificiale applicata al divertimento.</p>
+    </section>
+
+    <section>
+        <h2>4. La Matematica Dietro la Semplicità</h2>
+        <p>Dal punto di vista matematico, il tris è definito come un <strong>gioco risolto</strong>. Ciò significa che esiste una strategia ottimale che, se seguita da entrambi i giocatori, porta inevitabilmente a un pareggio. Esistono esattamente 255.168 partite possibili, ma se eliminiamo le rotazioni e le simmetrie, il numero di scenari unici si riduce drasticamente.</p>
+        
+        <p>Questa prevedibilità lo distingue dai moderni "game loops" basati sulla dopamina e sull'incertezza (come le loot box o il gioco d'azzardo). Nel tris, la ricompensa non deriva dal caso, ma dalla scoperta della strategia perfetta o dall'attesa di un errore dell'avversario.</p>
+    </section>
+
+    <section>
+        <h2>5. Il Tris Oggi: Educazione e IA</h2>
+        <p>Oggi il tris sopravvive come strumento pedagogico fondamentale. È spesso il primo programma che gli studenti di informatica scrivono per testare l'algoritmo <em>Minimax</em>, la base di molte IA moderne. Nonostante l'evoluzione verso il Metaverso, la realtà virtuale e gli eSport professionistici, la griglia 3x3 rimane l'archetipo universale della sfida ludica.</p>
+        
+        <h3>Valore Civico e Psicologico</h3>
+        <ul>
+            <li><strong>Accessibilità:</strong> Non richiede hardware costoso, garantendo equità sociale nel gioco.</li>
+            <li><strong>Sviluppo Cognitivo:</strong> Insegna la previsione delle mosse altrui e il pensiero strategico.</li>
+            <li><strong>Etica:</strong> Rappresenta un gioco "puro", privo di meccanismi di monetizzazione aggressiva.</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Conclusione</h2>
+        <p>In conclusione, la storia del tris è la storia del desiderio umano di ordine e competizione. Dalle pietre del Foro Romano ai bit dei supercomputer, questo gioco ci ricorda che non serve la complessità grafica per creare un'esperienza significativa. Come affermato nel contesto del gaming consapevole, la vera libertà nel gioco risiede nella capacità di capirne le regole e i meccanismi: il tris, nella sua trasparente semplicità, è forse l'unico gioco che non ha segreti, ma solo lezioni da impartire.</p>
+    </section>
+
+    </div>
+
+    
+
+ 
+       
+    </div>
+
+    <div id="footer">
+        Progetto di <a href="mailto:alessandro.bianchi@salesiani.novara.it">Alessandro Bianchi</a><br>
+        Scuola Salesiani Don Bosco – Novara – A.S. 2025/2026 – Classe 4B<br>
+        <a href="https://www.salesianinovara.it">www.salesianinovara.it</a>
+    </div>
+
+</body> 
+</html>
